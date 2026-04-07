@@ -1,0 +1,2 @@
+../Core/Src/Uart_service.c:8:6:UartService_Init	16	static
+../Core/Src/Uart_service.c:15:6:UartService_RxCpltCallback	16	static

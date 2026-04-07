@@ -1,0 +1,8 @@
+../Core/Src/Led_service.c:24:13:LED_SetAllOff	1
+../Core/Src/Led_service.c:29:13:LED_ApplyMode	4
+../Core/Src/Led_service.c:53:13:LED_StartUartConnectionTest	2
+../Core/Src/Led_service.c:65:13:LED_HandleUartTestInTimerIRQ	4
+../Core/Src/Led_service.c:89:13:LED_HandleBlinkInTimerIRQ	4
+../Core/Src/Led_service.c:110:6:LedService_Init	1
+../Core/Src/Led_service.c:116:6:LedService_HandleUartByte	5
+../Core/Src/Led_service.c:141:6:LedService_TimerIrqHandler	1

@@ -1,0 +1,6 @@
+../Core/Src/fame.c:37:16:Fame_CalcBcc	24	static
+../Core/Src/fame.c:50:13:Fame_SendResponse	24	static
+../Core/Src/fame.c:66:16:Fame_HandleCommand	16	static
+../Core/Src/fame.c:166:6:Fame_Init	4	static
+../Core/Src/fame.c:176:6:Fame_ProcessReceivedByte	32	static
+../Core/Src/fame.c:249:6:Fame_TimerIrqHandler	8	static
